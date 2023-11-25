@@ -22,6 +22,6 @@ To get started with the "Average Javascript Enjoyers" webshop, head over to the 
 * **Development:** Interested in the codebase? Head to [Development] for information on setting up a development environment and contributing to the code.
 
 ## Support and Feedback
-If you encounter any issues, have questions, or want to provide feedback, please visit the [Issues](https://github.com/average-js-enojoyers/average-js-webshop/issues) section. We appreciate your input and look forward to making the "Average Javascript Enjoyers" webshop even better!
+If you encounter any issues, have questions, or want to provide feedback, please visit the [Issues](https://github.com/average-js-enjoyers/average-js-webshop/issues) section. We appreciate your input and look forward to making the "Average Javascript Enjoyers" webshop even better!
 
 Thank you for choosing our webshop. Happy shopping, and enjoy your JavaScript journey! 🛍️🚀
