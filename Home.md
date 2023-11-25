@@ -13,13 +13,13 @@ The "Average Javascript Enjoyers" webshop is a versatile e-commerce platform bui
 * **Customization:** Tailor the webshop to your specific needs with customizable themes and configurations.
 
 ## Getting Started
-To get started with the "Average Javascript Enjoyers" webshop, head over to the [Getting Started](https://chat.openai.com/c/Getting-Started) page. This section provides detailed instructions on installation, setup, and basic configuration.
+To get started with the "Average Javascript Enjoyers" webshop, head over to the [Getting Started] page. This section provides detailed instructions on installation, setup, and basic configuration.
 
 ## Documentation Sections
 * **Usage:** Explore how to use the webshop, from browsing products to completing a purchase. Find code examples and detailed instructions in the [Usage] section.
 * **Configuration:** Customize the webshop to suit your requirements by following the guidelines in the [Configuration] section.
 * **Contributing:** We welcome contributions! Learn how to contribute to the project in the [Contributing] section.
-* **Development:** Interested in the codebase? Head to [Development](https://chat.openai.com/c/Development) for information on setting up a development environment and contributing to the code.
+* **Development:** Interested in the codebase? Head to [Development] for information on setting up a development environment and contributing to the code.
 
 ## Support and Feedback
 If you encounter any issues, have questions, or want to provide feedback, please visit the [Issues](https://github.com/average-js-enojoyers/average-js-webshop/issues) section. We appreciate your input and look forward to making the "Average Javascript Enjoyers" webshop even better!
