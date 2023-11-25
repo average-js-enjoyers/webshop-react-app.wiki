@@ -1,3 +1,4 @@
+![ajse](https://github.com/average-js-enjoyers/average-js-webshop/assets/33122201/fc24fe6a-c45a-4697-8226-5f21d67faeec)
 # Average Javascript Enjoyers Webshop
 Welcome to the official documentation for the Average Javascript Enjoyers Webshop! 🚀
 
