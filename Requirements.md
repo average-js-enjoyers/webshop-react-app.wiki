@@ -10,8 +10,6 @@ Given the limited amount of time and the team's experience level, it's crucial t
 
 # Roadmap
 
-# Sprint Roadmap
-
 ## Project Basics
 
 - **Start:** October 2, 2023
