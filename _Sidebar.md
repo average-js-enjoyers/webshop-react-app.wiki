@@ -4,3 +4,4 @@
 - [Requirements](Requirements-📃) 📃
 - [Roadmap](Roadmap-🗺️) 🗺️
 - [Design](Design-✏️) ✏️
+- [Planned Features](Planned Features-🔮) 🔮
