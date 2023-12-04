@@ -49,7 +49,7 @@ Here are the user stories for the User Registration and Authentication features:
 ### 🏷️ Product Categories
 - **User Story**: As a **user**, I want a **3-level category structure** so that I can **easily navigate** and find products.
 - **DoD**:
-  - [] 3-level category structure is displayed.
+  [ ] 3-level category structure is displayed.
   - ✅ Ease of navigation through all three levels.
   - ✅ Highlighted products section implemented.
   - ✅ Backend supports manual and/or traffic-based selection for highlighted products.
