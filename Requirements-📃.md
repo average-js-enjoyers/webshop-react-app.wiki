@@ -1,19 +1,3 @@
-# Scope:
-Given the limited amount of time and the team's experience level, it's crucial to set a realistic scope. For a webshop, basic features might include:
-* User Registration and Authentication
-* Product Display
-* Shopping Cart
-* Checkout Process
-* Order History
-* Basic Admin Panel for Product Management
-* Project Deployment & Hosting & Maintenance (Turn-key solution)
-
-# Requirements
-
-Here are the user stories for the User Registration and Authentication features:
-
----
-
 ## User Registration and Authentication:
 
 ### Sign up:
