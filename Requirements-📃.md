@@ -13,29 +13,26 @@ This initiative serves as a foundational guide for the upcoming development phas
 ## 🚀 "USER" EPICS - User Registration and Authentication
 
 ### 🎯 EPIC - Sign Up
-- [ ] As a **user**, I want to provide my **first name, last name, email, and password** to **create an account**.
-- [ ] As a **user**, I want to receive a **confirmation email upon successful registration** to **verify my account**.
-- [ ] As a **user**, I want to sign up using my **Google or Facebook account** for **easier and faster registration**.
-- [ ] As a **user**, I want **two-factor authentication via email** for **enhanced security**.
+- [x] As a **user**, I want to provide only my **email** to **quickly create an account**.
+- [x] As a **user**, I want to receive a **confirmation email upon successful registration** to **verify my account**.
+- [x] As a **user**, I want to sign up using my **Google or Facebook account** for **easier and faster registration**.
+- [x] As a **user**, I want **to be onboarded after signing up** so that **I am not overwhelmed at the point of registration**.
 - [ ] As a **user**, I want to agree to the **GDPR (Privacy Policy & Terms of Agreement)** to **understand my data rights and usage**.
-- [ ] As a **user**, I want access to a **dummy 'Need help?' link** for **support during the registration process**.
-- [ ] As a **user**, I want a **Captcha verification** to **prevent automated sign-ups**.
-- [ ] As a **user**, I want the option to use a **magic link** for **simplified login**.
 
 ### 🎯 EPIC - Sign In
-- [ ] As a **user**, I want to log in using my **email and password** to **access my account**.
-- [ ] As a **user**, I want **JWT or session-based authentication** for a **secure login**.
-- [ ] As a **user**, I want **error handling for incorrect email or password** to **identify login issues**.
+- [x] As a **user**, I want to log in using my **email and password** to **access my account**.
+- [x] As a **user**, I want **JWT or session-based authentication** for a **secure login**.
+- [x] As a **user**, I want **error handling for incorrect email or password** to **identify login issues**.
 
 ### 🎯 EPIC - Password Reset
-- [ ] As a **user**, I want the ability to **request a password reset link** sent to my email for **account recovery**.
-- [ ] As a **user**, I want a **temporary token for reset** with an **expiration time** to **secure the process**.
-- [ ] As a **user**, I want to **click on a link in the email** and be directed to a **reset page** to set a new password.
+- [x] As a **user**, I want the ability to **request a password reset link** sent to my email for **account recovery**.
+- [x] As a **user**, I want a **temporary token for reset** with an **expiration time** to **secure the process**.
+- [x] As a **user**, I want to **click on a link in the email** and be directed to a **reset page** to set a new password.
 
 ### 🎯 EPIC - Profile Page
-- [ ] As a **user**, I want to **view and update my personal details**, including name, billing & shipping addresses, nickname, and photo upload for **personal account management**.
+- [ ] As a **user**, I want to **view and update my personal details**, including name, billing & shipping addresses, and photo upload for **personal account management**.
 - [ ] As a **user**, I want to view my **purchase history** to **keep track of my transactions**.
-- [ ] As a **user**, I want a **change password option** for **maintaining account security**.
+- [x] As a **user**, I want a **change password option** for **maintaining account security**.
 
 ## 📦 "PRODUCT" EPICS - Product Display and Management
 
