@@ -44,41 +44,120 @@ Here are the user stories for the User Registration and Authentication features:
 
 ---
 
-## Product Display:
+## 📦 Product Display
 
-### Product Categories:
-- As a **user**, I want a **3-level category structure** so that I can **easily navigate** and find products.
-- As a **user**, I want to see **highlighted products** selected either **manually by an admin or based on traffic** (like top 10% popular products) so that I can quickly discover **popular or recommended items**.
+### 🏷️ Product Categories
+- **User Story**: As a **user**, I want a **3-level category structure** so that I can **easily navigate** and find products.
+- **DoD**:
+  - ✅ 3-level category structure is displayed.
+  - ✅ Ease of navigation through all three levels.
+  - ✅ Highlighted products section implemented.
+  - ✅ Backend supports manual and/or traffic-based selection for highlighted products.
+  - ✅ Top 10% popular products are accurately updated and displayed.
 
-### Product Listing:
-- As a **user**, I want to see each product's **image, name, price, and a short description** so that I can **quickly understand** what's available.
-- As a **user**, I want **pagination functionality** to easily **navigate through a large number of products**.
-- As a **user**, I want **sort and filter options** (e.g., by price, category) to **find products that meet my specific requirements**.
-- As a **user**, I want **preset quick filter and sort options** (e.g., from lowest price, most popular, highest reviewed) so that I can **conveniently access products based on common preferences**.
+- **User Story**: As a **user**, I want to see **highlighted products** selected either **manually by an admin or based on traffic** so that I can discover **popular or recommended items**.
+- **DoD**:
+  - ✅ Highlighted products feature is implemented and visible.
+  - ✅ Admin can manually select products to highlight.
+  - ✅ Algorithm for selecting products based on traffic is operational.
 
-### Product Detail Page:
-- As a **user**, I want a **detailed description that resembles a sub-webpage** for **in-depth information** about the product.
-- As a **user**, I want a **larger product image that I can zoom and pan** to **better examine the product**.
-- As a **user**, I want to see **detailed product specs** to **understand the features and quality** of the product.
-- As a **user**, I want an **option to add products to my cart** to **facilitate my shopping experience**.
-- As a **user**, I want a **price tracker with email notifications** to **stay informed about price changes**.
-- As a **user**, I want a **Questions & Answers section** to **gain more insights** about the product.
-- As a **user**, I want to view **estimated shipping dates with different options** to **plan my purchase accordingly**.
-- As a **user**, I want the ability to **add products to favorites and organize them into folders** for **easy access in the future**.
-- As a **user**, I want to see **different product versions** (like color and size options) to **choose the one that best suits my needs**.
+### 📋 Product Listing
+- **User Story**: As a **user**, I want to see each product's **image, name, price, and a short description** so that I can **quickly understand** what's available.
+- **DoD**:
+  - ✅ Each product listing includes image, name, price, and short description.
 
-### Product Reviews:
-- As a **user**, I want to **submit reviews (up to 5 stars)** so that I can **share my experience** with others.
-- As a **user**, I want **pagination for reviews** to **easily browse through feedback**.
-- As a **user**, I want to see the **average rating and distribution** (how many 1's, 5's, etc.) to **quickly assess product quality**.
-- As a **user**, I want to know **how many people recommend the product** (%) to **gauge general satisfaction**.
-- As a **user**, I want the ability to **attach photos with my reviews** for a **more informative feedback**.
-- As a **user**, I want to **filter and sort reviews** and use a **text search** within them for **specific insights**.
+- **User Story**: As a **user**, I want **pagination functionality** to easily **navigate through a large number of products**.
+- **DoD**:
+  - ✅ Pagination functionality is implemented and functional.
 
-### Search Functionality:
-- As a **user**, I want to **search for products by name or category** so that I can **find specific items quickly**.
-- As a **user**, I want the **search results displayed in the product listing format** for **consistency in browsing**.
-- As a **user**, I want **real-time search results** for a **more efficient and responsive search experience**.
+- **User Story**: As a **user**, I want **sort and filter options** to **find products that meet my specific requirements**.
+- **DoD**:
+  - ✅ Sort and filter options are available and functional.
+
+- **User Story**: As a **user**, I want **preset quick filter and sort options** so that I can **access products based on common preferences**.
+- **DoD**:
+  - ✅ Preset quick filter and sort options are implemented and functional.
+
+### 📄 Product Detail Page
+- **User Story**: As a **user**, I want a **detailed description like a sub-webpage** for **in-depth information** about the product.
+- **DoD**:
+  - ✅ Detailed product description resembling a sub-webpage is implemented.
+
+- **User Story**: As a **user**, I want a **larger product image to zoom and pan**.
+- **DoD**:
+  - ✅ Larger, zoomable, and pannable product images are available.
+
+- **User Story**: As a **user**, I want to see **detailed product specs**.
+- **DoD**:
+  - ✅ Detailed product specifications are displayed.
+
+- **User Story**: As a **user**, I want an **option to add products to my cart**.
+- **DoD**:
+  - ✅ Add to cart functionality is implemented and tested.
+
+- **User Story**: As a **user**, I want a **price tracker with email notifications**.
+- **DoD**:
+  - ✅ Price tracker with email notification functionality is operational.
+
+- **User Story**: As a **user**, I want a **Questions & Answers section**.
+- **DoD**:
+  - ✅ A Questions & Answers section is available and functional.
+
+- **User Story**: As a **user**, I want to view **estimated shipping dates with different options**.
+- **DoD**:
+  - ✅ Estimated shipping dates and options are displayed correctly.
+
+- **User Story**: As a **user**, I want to **add products to favorites and organize them into folders**.
+- **DoD**:
+  - ✅ Functionality to add products to favorites and organize them into folders is implemented and tested.
+
+- **User Story**: As a **user**, I want to see **different product versions**.
+- **DoD**:
+  - ✅ Different product versions are displayed and selectable.
+
+### 🌟 Product Reviews
+- **User Story**: As a **user**, I want to **submit reviews (up to 5 stars)**.
+- **DoD**:
+  - ✅ Users can submit reviews with a rating system up to 5 stars.
+
+- **User Story**: As a **user**, I want **pagination for reviews**.
+- **DoD**:
+  - ✅ Pagination for reviews is implemented and functional.
+
+- **User Story**: As a **user**, I want to see the **average rating and distribution**.
+- **DoD**:
+  - ✅ Display of average rating and rating distribution is accurate.
+
+- **User Story**: As a **user**, I want to know **how many people recommend the product**.
+- **
+
+DoD**:
+  - ✅ The percentage of users recommending the product is calculated and displayed correctly.
+
+- **User Story**: As a **user**, I want to **attach photos with my reviews**.
+- **DoD**:
+  - ✅ Users can attach photos with their reviews.
+
+- **User Story**: As a **user**, I want to **filter and sort reviews**.
+- **DoD**:
+  - ✅ Reviews can be filtered, sorted, and text-searched.
+
+### 🔍 Search Functionality
+- **User Story**: As a **user**, I want to **search for products by name or category**.
+- **DoD**:
+  - ✅ Users can search for products by name or category.
+
+- **User Story**: As a **user**, I want the **search results in the product listing format**.
+- **DoD**:
+  - ✅ Search results are displayed in the product listing format.
+
+- **User Story**: As a **user**, I want **real-time search results**.
+- **DoD**:
+  - ✅ Real-time search results are implemented and functional.
+
+---
+
+This format clearly aligns each user story with its respective Definition of Done, providing a structured and visually appealing way to present the requirements and their fulfillment criteria.
 
 ---
 
