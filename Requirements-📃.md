@@ -17,30 +17,78 @@ Here are the user stories for the User Registration and Authentication features:
 ## User Registration and Authentication:
 
 ### Sign up:
-- As a **user**, I want to provide my **first name, last name, email, and password** to **create an account**.
-- As a **user**, I want **basic validation** on my email and a **password strength requirement** to ensure **secure and valid credentials**.
-- As a **user**, I want to receive a **confirmation email upon successful registration** to **verify my account**.
-- As a **user**, I want to sign up using my **Google or Facebook account** for **easier and faster registration**.
-- As a **user**, I want **two-factor authentication via email** for **enhanced security**.
-- As a **user**, I want to agree to the **GDPR (Privacy Policy & Terms of Agreement)** to **understand my data rights and usage**.
-- As a **user**, I want access to a **dummy 'Need help?' link** for **support during the registration process**.
-- As a **user**, I want a **Captcha verification** to **prevent automated sign-ups**.
-- As a **user**, I want the option to use a **magic link** for **simplified login**.
+- **User Story**: As a **user**, I want to provide my **first name, last name, email, and password** to **create an account**.
+- **DoD**:
+  - [ ] Account creation functionality with first name, last name, email, and password.
+  - [ ] Basic validation on email.
+  - [ ] Password strength requirement implemented.
+
+- **User Story**: As a **user**, I want to receive a **confirmation email upon successful registration** to **verify my account**.
+- **DoD**:
+  - [ ] Confirmation email is sent upon successful registration.
+
+- **User Story**: As a **user**, I want to sign up using my **Google or Facebook account** for **easier and faster registration**.
+- **DoD**:
+  - [ ] Integration with Google and Facebook for account registration.
+
+- **User Story**: As a **user**, I want **two-factor authentication via email** for **enhanced security**.
+- **DoD**:
+  - [ ] Two-factor authentication via email is implemented.
+
+- **User Story**: As a **user**, I want to agree to the **GDPR (Privacy Policy & Terms of Agreement)** to **understand my data rights and usage**.
+- **DoD**:
+  - [ ] GDPR compliance with Privacy Policy & Terms of Agreement acceptance.
+
+- **User Story**: As a **user**, I want access to a **dummy 'Need help?' link** for **support during the registration process**.
+- **DoD**:
+  - [ ] 'Need help?' support link is provided.
+
+- **User Story**: As a **user**, I want a **Captcha verification** to **prevent automated sign-ups**.
+- **DoD**:
+  - [ ] Captcha verification implemented to prevent automated sign-ups.
+
+- **User Story**: As a **user**, I want the option to use a **magic link** for **simplified login**.
+- **DoD**:
+  - [ ] Magic link option for simplified login is available.
 
 ### Log in:
-- As a **user**, I want to log in using my **email and password** to **access my account**.
-- As a **user**, I want **JWT or session-based authentication** for a **secure login**.
-- As a **user**, I want **error handling for incorrect email or password** to **identify login issues**.
+- **User Story**: As a **user**, I want to log in using my **email and password** to **access my account**.
+  - **DoD**:
+    - [ ] Login functionality with email and password.
+
+- **User Story**: As a **user**, I want **JWT or session-based authentication** for a **secure login**.
+  - **DoD**:
+    - [ ] Implementation of JWT or session-based authentication.
+
+- **User Story**: As a **user**, I want **error handling for incorrect email or password** to **identify login issues**.
+  - **DoD**:
+    - [ ] Error handling for incorrect email or password.
 
 ### Password Reset:
-- As a **user**, I want the ability to **request a password reset link** sent to my email for **account recovery**.
-- As a **user**, I want a **temporary token for reset** with an **expiration time** to **secure the process**.
-- As a **user**, I want to **click on a link in the email** and be directed to a **reset page** to set a new password.
+- **User Story**: As a **user**, I want the ability to **request a password reset link** sent to my email for **account recovery**.
+  - **DoD**:
+    - [ ] Password reset link sent to email functionality.
+
+- **User Story**: As a **user**, I want a **temporary token for reset** with an **expiration time** to **secure the process**.
+  - **DoD**:
+    - [ ] Temporary token for password reset with expiration time.
+
+- **User Story**: As a **user**, I want to **click on a link in the email** and be directed to a **reset page** to set a new password.
+  - **DoD**:
+    - [ ] Link in the email directs to a password reset page.
 
 ### Profile Page:
-- As a **user**, I want to **view and update my personal details**, including name, billing & shipping addresses, nickname, and photo upload for **personal account management**.
-- As a **user**, I want to view my **purchase history** to **keep track of my transactions**.
-- As a **user**, I want a **change password option** for **maintaining account security**.
+- **User Story**: As a **user**, I want to **view and update my personal details**, including name, billing & shipping addresses, nickname, and photo upload for **personal account management**.
+  - **DoD**:
+    - [ ] Functionality to view and update personal details.
+
+- **User Story**: As a **user**, I want to view my **purchase history** to **keep track of my transactions**.
+  - **DoD**:
+    - [ ] Purchase history view is available.
+
+- **User Story**: As a **user**, I want a **change password option** for **maintaining account security**.
+  - **DoD**:
+    - [ ] Change password functionality is available.
 
 ---
 
@@ -227,3 +275,4 @@ This format clearly aligns each user story with its respective Definition of Don
 
 ### User Management (Optional):
 - As an **admin**, I want to **perform CRUD operations on user data** and **manage user accounts** for **maintaining a secure and orderly user base**.
+
