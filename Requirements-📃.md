@@ -1,4 +1,4 @@
-## **Webshop Requirements: 'Initiative' Overview**
+# **Webshop Requirements: 'Initiative' Overview**
 
 Our goal is to create a dynamic and user-friendly webshop that excels in customer experience and efficient management.
 
