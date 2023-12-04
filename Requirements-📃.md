@@ -1,38 +1,3 @@
-# Table of Contents
-
-1. [User Registration and Authentication](#user-registration-and-authentication)
-   - [Sign up](#sign-up)
-   - [Log in](#log-in)
-   - [Password Reset](#password-reset)
-   - [Profile Page](#profile-page)
-   
-2. [Product Display](#product-display)
-   - [Product Categories](#product-categories)
-   - [Product Listing](#product-listing)
-   - [Product Detail Page](#product-detail-page)
-   - [Product Reviews](#product-reviews)
-   - [Search Functionality](#search-functionality)
-   
-3. [Shopping Cart](#shopping-cart)
-   - [Cart Overview](#cart-overview)
-   - [Checkout Button](#checkout-button)
-   
-4. [Checkout Process](#checkout-process)
-   - [Delivery Address](#delivery-address)
-   - [Payment Method](#payment-method)
-   - [Order Summary](#order-summary)
-   - [Confirmation](#confirmation)
-   
-5. [Order History](#order-history)
-   - [List of Orders](#list-of-orders)
-   - [Order Detail](#order-detail)
-   
-6. [Admin Panel](#admin-panel)
-   - [Login](#login)
-   - [Product Management](#product-management)
-   - [Order Management](#order-management)
-   - [User Management (Optional)](#user-management-optional)
-
 ## User Registration and Authentication:
 
 ### Sign up:
