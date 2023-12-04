@@ -10,7 +10,7 @@
 - [ ] As a **user**, I want a **Captcha verification** to **prevent automated sign-ups**.
 - [ ] As a **user**, I want the option to use a **magic link** for **simplified login**.
 
-### Log in:
+### Sign in:
 - [ ] As a **user**, I want to log in using my **email and password** to **access my account**.
 - [ ] As a **user**, I want **JWT or session-based authentication** for a **secure login**.
 - [ ] As a **user**, I want **error handling for incorrect email or password** to **identify login issues**.
