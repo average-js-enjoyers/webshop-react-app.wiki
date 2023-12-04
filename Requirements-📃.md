@@ -81,9 +81,9 @@ Here are the user stories for the User Registration and Authentication features:
 
 ---
 
-## Shopping Cart:
+## 🛒 Shopping Cart
 
-### Cart Overview:
+### 🛒 Cart Overview:
 - [ ] As a **user**, I want to **list products in my cart** with their images, names, quantities, prices, and total price to **review my selections**.
 - [ ] As a **user**, I want to see the **free shipping threshold** to **know how much more I need to purchase for free shipping**.
 - [ ] As a **user**, I want to see a **top product recommendation from a connected category** for **potential interest**.
@@ -91,27 +91,27 @@ Here are the user stories for the User Registration and Authentication features:
 - [ ] As a **user**, I want to see the **total price for all items** in my cart to **understand the total cost**.
 - [ ] As a **user**, I want to **apply a simple % discount coupon** on the total cart value and benefit from **coupon market research**.
 
-### Checkout Button:
+### 🏁 Checkout Button:
 - [ ] As a **user**, I want to be led to the **checkout page if I am logged in** to **proceed with my purchase**.
 - [ ] As a **user**, I want to be directed to the **login/sign-up page if I am not authenticated** to **either log in or create an account**.
 
 ---
 
-## Checkout Process:
+## 🛒 Checkout Process
 
-### Delivery Address:
+### 🚚 Delivery Address:
 - [ ] As a **user**, I want to **select or add a new billing & shipping address** for **accurate delivery**.
 - [ ] As a **user**, I want to **select a shipping mode** for **flexible delivery options**.
 - [ ] As a **user**, I want to **choose a payment mode** for **convenient payment**.
 
-### Payment Method:
+### 💳 Payment Method:
 - [ ] As a **user**, I want **integration with a payment gateway** for **secure and easy transactions**.
 
-### Order Summary:
+### 📝 Order Summary:
 - [ ] As a **user**, I want to **see all products, quantities, individual prices, and total price** in my order for a **final review before purchase**.
 - [ ] As a **user**, I want a **confirm button to finalize the order** for **completing my purchase**.
 
-### Confirmation:
+### 🎉 Confirmation:
 - [ ] As a **user**, I want to see a **confirmation message upon successful order placement** for **assurance of my purchase**.
 - [ ] As a **user**, I want to **accept Terms of Use & GDPR and subscribe to a newsletter** for **legal compliance and updates**.
 - [ ] As a **user**, I want to receive an **email confirmation** with a **custom PDF invoice** for **record-keeping**.
@@ -119,31 +119,31 @@ Here are the user stories for the User Registration and Authentication features:
 
 ---
 
-## Order History:
+## 📦 Order History
 
-### List of Orders:
+### 📜 List of Orders:
 - [ ] As a **user**, I want to **view a list of my orders** with their numbers, dates, total amounts, and statuses to **track my purchases**.
 - [ ] As a **user**, I want access to **PDF invoices** for **record purposes**.
 - [ ] As a **user**, I want to **check live order states** to **stay updated on my order's progress**.
 
-### Order Detail:
+### 📄 Order Detail:
 - [ ] As a **user**, I want to **click on an order number to view detailed information** including products, quantities, total price, delivery address, and payment method used for **detailed order review**.
 
 ---
 
-## Admin Panel:
+## 🧑‍💼 Admin Panel
 
-### Login:
+### 🔐 Login:
 - [ ] As an **admin**, I want a **separate admin login** for **secure access to management tools**.
 - [ ] As an **admin**, I want a **dashboard overview** displaying the number of orders, registered users, and total sales for **easy tracking of store performance**.
 
-### Product Management:
+### 🛍️ Product Management:
 - [ ] As an **admin**, I want to **add new products** with essential fields and **edit or delete existing products** for **effective product management**.
 - [ ] As an **admin**, I want to **manage and reply to reviews** for **customer engagement and feedback management**.
 
-### Order Management:
+### 📦 Order Management:
 - [ ] As an **admin**, I want to **view all orders and update their status** for **efficient order processing**.
 - [ ] As an **admin**, I want to **view order details** including delivery address and payment method for **order verification**.
 
-### User Management (Optional):
+### 👤 User Management (Optional):
 - [ ] As an **admin**, I want to **perform CRUD operations on user data** and **manage user accounts** for **maintaining a secure and orderly user base**.
