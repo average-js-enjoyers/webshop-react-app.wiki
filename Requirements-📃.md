@@ -1,6 +1,6 @@
-## User Registration and Authentication:
+## "USER" EPICS - User Registration and Authentication:
 
-### Sign up:
+### EPIC - Sign up:
 - [ ] As a **user**, I want to provide my **first name, last name, email, and password** to **create an account**.
 - [ ] As a **user**, I want to receive a **confirmation email upon successful registration** to **verify my account**.
 - [ ] As a **user**, I want to sign up using my **Google or Facebook account** for **easier and faster registration**.
