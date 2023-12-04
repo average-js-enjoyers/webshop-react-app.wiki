@@ -10,34 +10,37 @@ Given the limited amount of time and the team's experience level, it's crucial t
 
 # Requirements
 
+Here are the user stories for the User Registration and Authentication features:
+
+---
+
 ## User Registration and Authentication:
 
 ### Sign up:
-- Fields: First name, Last name, Email (unique), Password (hashed and stored securely), Confirm Password.
-- Basic validation: Email format check. Password strength requirements (e.g., minimum 8 characters, at least one uppercase, one lowercase, one number).
-- Confirmation email upon successful registration
-- Google + Facebook Authentication
-- Two Factor Authentication with Email
-- GDPR (Privacy Policy & Terms of Agreement)
-- Dummy “Need help?” link
-- ( Captcha )
-- ( Magic link )
+- As a **user**, I want to provide my **first name, last name, email, and password** to **create an account**.
+- As a **user**, I want **basic validation** on my email and a **password strength requirement** to ensure **secure and valid credentials**.
+- As a **user**, I want to receive a **confirmation email upon successful registration** to **verify my account**.
+- As a **user**, I want to sign up using my **Google or Facebook account** for **easier and faster registration**.
+- As a **user**, I want **two-factor authentication via email** for **enhanced security**.
+- As a **user**, I want to agree to the **GDPR (Privacy Policy & Terms of Agreement)** to **understand my data rights and usage**.
+- As a **user**, I want access to a **dummy 'Need help?' link** for **support during the registration process**.
+- As a **user**, I want a **Captcha verification** to **prevent automated sign-ups**.
+- As a **user**, I want the option to use a **magic link** for **simplified login**.
 
 ### Log in:
-- Fields: Email, Password.
-- JWT (JSON Web Token) or session-based authentication upon successful login.
-- Error handling for incorrect email or password.
+- As a **user**, I want to log in using my **email and password** to **access my account**.
+- As a **user**, I want **JWT or session-based authentication** for a **secure login**.
+- As a **user**, I want **error handling for incorrect email or password** to **identify login issues**.
 
 ### Password Reset:
-- Users can request a password reset link sent to their email.
-- Temporary token generated for reset, with an expiration time.
-- Users click on the link in the email, are directed to a reset page to provide a new password.
+- As a **user**, I want the ability to **request a password reset link** sent to my email for **account recovery**.
+- As a **user**, I want a **temporary token for reset** with an **expiration time** to **secure the process**.
+- As a **user**, I want to **click on a link in the email** and be directed to a **reset page** to set a new password.
 
 ### Profile Page:
-- Users can view and update their personal details.
-- Name, list of billing & shipping addresses, nickname, photo upload
-- Purchase history
-- Change password option.
+- As a **user**, I want to **view and update my personal details**, including name, billing & shipping addresses, nickname, and photo upload for **personal account management**.
+- As a **user**, I want to view my **purchase history** to **keep track of my transactions**.
+- As a **user**, I want a **change password option** for **maintaining account security**.
 
 ---
 
@@ -82,66 +85,66 @@ Given the limited amount of time and the team's experience level, it's crucial t
 ## Shopping Cart:
 
 ### Cart Overview:
-- List products added to the cart with image, name, quantity, price, and total price.
-- Show free shipping threshold
-- Show top product as recommendation from connected category
-- Option to remove a product or adjust quantity.
-- Display total price for all items.
-- Apply simple % discount coupon on total cart value + coupon market research
+- As a **user**, I want to **list products in my cart** with their images, names, quantities, prices, and total price to **review my selections**.
+- As a **user**, I want to see the **free shipping threshold** to **know how much more I need to purchase for free shipping**.
+- As a **user**, I want to see a **top product recommendation from a connected category** for **potential interest**.
+- As a **user**, I want the option to **remove a product or adjust its quantity** in my cart for **better control over my purchase**.
+- As a **user**, I want to see the **total price for all items** in my cart to **understand the total cost**.
+- As a **user**, I want to **apply a simple % discount coupon** on the total cart value and benefit from **coupon market research**.
 
 ### Checkout Button:
-- Leads to the checkout page if the user is logged in.
-- Leads to the login/sign-up page if the user is not authenticated.
+- As a **user**, I want to be led to the **checkout page if I am logged in** to **proceed with my purchase**.
+- As a **user**, I want to be directed to the **login/sign-up page if I am not authenticated** to **either log in or create an account**.
+
+---
 
 ## Checkout Process:
 
 ### Delivery Address:
-- Select or add new billing & shipping address
-- Select shipping mode (in store, shipping, GLS pont)
-- Select payment mode (credit card / bank transfer / on receipt)
+- As a **user**, I want to **select or add a new billing & shipping address** for **accurate delivery**.
+- As a **user**, I want to **select a shipping mode** for **flexible delivery options**.
+- As a **user**, I want to **choose a payment mode** for **convenient payment**.
 
 ### Payment Method:
-- Integration with a payment gateway (Barion / Simple).
+- As a **user**, I want **integration with a payment gateway** for **secure and easy transactions**.
 
 ### Order Summary:
-- Display all products, quantities, individual prices, and total price.
-- Confirm button to finalize the order.
+- As a **user**, I want to **see all products, quantities, individual prices, and total price** in my order for a **final review before purchase**.
+- As a **user**, I want a **confirm button to finalize the order** for **completing my purchase**.
 
 ### Confirmation:
-- Display a confirmation message upon successful order placement.
-- Accepts Terms of Use & GDPR & subscribe to newsletter
-- Send an email confirmation.
-- Invoice generation
-- Custom PDF invoice sent in email
-- Optionally connect with   / Billingo API
+- As a **user**, I want to see a **confirmation message upon successful order placement** for **assurance of my purchase**.
+- As a **user**, I want to **accept Terms of Use & GDPR and subscribe to a newsletter** for **legal compliance and updates**.
+- As a **user**, I want to receive an **email confirmation** with a **custom PDF invoice** for **record-keeping**.
+- As a **user**, I want the option to **connect with an API for invoice management** for **efficient invoice processing**.
+
+---
 
 ## Order History:
 
 ### List of Orders:
-- Display order number, date, total amount, and status (e.g., processing, shipped, delivered).
-- PDF invoice
-- Check live order states (e.g. gathering from supplier, under shipping)
+- As a **user**, I want to **view a list of my orders** with their numbers, dates, total amounts, and statuses to **track my purchases**.
+- As a **user**, I want access to **PDF invoices** for **record purposes**.
+- As a **user**, I want to **check live order states** to **stay updated on my order's progress**.
 
 ### Order Detail:
-- Click on an order number to view detailed information including products, quantities, total price, delivery address, and payment method used.
+- As a **user**, I want to **click on an order number to view detailed information** including products, quantities, total price, delivery address, and payment method used for **detailed order review**.
+
+---
 
 ## Admin Panel:
 
 ### Login:
-- Separate admin login (different from users).
-- Dashboard overview displaying number of orders, registered users, and total sales.
+- As an **admin**, I want a **separate admin login** for **secure access to management tools**.
+- As an **admin**, I want a **dashboard overview** displaying the number of orders, registered users, and total sales for **easy tracking of store performance**.
 
 ### Product Management:
-
-- Add new products with fields: name, description, price, image upload, category.
-- Edit existing product details.
-- Delete products.
-- Manage and reply to reviews.
+- As an **admin**, I want to **add new products** with essential fields and **edit or delete existing products** for **effective product management**.
+- As an **admin**, I want to **manage and reply to reviews** for **customer engagement and feedback management**.
 
 ### Order Management:
-- View all orders.
-- Update order status.
-- View order details including delivery address and payment method.
-- User Management (optional, if time permits):
-- CRUD user data
-- Ban/unban or deactivate user accounts.
+- As an **admin**, I want to **view all orders and update their status** for **efficient order processing**.
+- As an **admin**, I want to **view order details** including delivery address and payment method for **order verification**.
+
+### User Management (Optional):
+- As an **admin**, I want to **perform CRUD operations on user data** and **manage user accounts** for **maintaining a secure and orderly user base**.
