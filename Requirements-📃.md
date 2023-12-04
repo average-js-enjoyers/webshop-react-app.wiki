@@ -39,43 +39,45 @@ Given the limited amount of time and the team's experience level, it's crucial t
 - Purchase history
 - Change password option.
 
+---
+
 ## Product Display:
 
 ### Product Categories:
-- 3 level category structure
-- Highlighted products (manually from admin or based on traffic (e.g. top 10% of products are highlighted))
+- As a **user**, I want a **3-level category structure** so that I can **easily navigate** and find products.
+- As a **user**, I want to see **highlighted products** selected either **manually by an admin or based on traffic** (like top 10% popular products) so that I can quickly discover **popular or recommended items**.
 
 ### Product Listing:
-- Display product image, name, price, and a short description.
-- Pagination functionality.
-- Sort and filter options (e.g., by price, category).
-- Preset quick filter & sort (e.g. from lowest price / most popular / highest reviewed)
+- As a **user**, I want to see each product's **image, name, price, and a short description** so that I can **quickly understand** what's available.
+- As a **user**, I want **pagination functionality** to easily **navigate through a large number of products**.
+- As a **user**, I want **sort and filter options** (e.g., by price, category) to **find products that meet my specific requirements**.
+- As a **user**, I want **preset quick filter and sort options** (e.g., from lowest price, most popular, highest reviewed) so that I can **conveniently access products based on common preferences**.
 
 ### Product Detail Page:
-- Detailed description that looks like a sub webpage
-- Larger product image that can be zoomed & panned
-- Product specs
-- Option to add to cart.
-- Price tracker (email notification) as a routine script (e.g. 3x daily)
-- Questions & Answers
-- Estimated shipping date (different options)
-- Add to favorites (with folders)
-- Product versions (red/black, 16/64GB)
+- As a **user**, I want a **detailed description that resembles a sub-webpage** for **in-depth information** about the product.
+- As a **user**, I want a **larger product image that I can zoom and pan** to **better examine the product**.
+- As a **user**, I want to see **detailed product specs** to **understand the features and quality** of the product.
+- As a **user**, I want an **option to add products to my cart** to **facilitate my shopping experience**.
+- As a **user**, I want a **price tracker with email notifications** to **stay informed about price changes**.
+- As a **user**, I want a **Questions & Answers section** to **gain more insights** about the product.
+- As a **user**, I want to view **estimated shipping dates with different options** to **plan my purchase accordingly**.
+- As a **user**, I want the ability to **add products to favorites and organize them into folders** for **easy access in the future**.
+- As a **user**, I want to see **different product versions** (like color and size options) to **choose the one that best suits my needs**.
 
-### Product Reviews
-- Users can submit reviews (up to 5 stars)
-- Pagination
-- Average rating
-- 1-5 scale (how many 1’s, 5’s etc.)
-- How many people recommend the product (%)
-- Attach photo
-- Filter & sort reviews
-- Text search
+### Product Reviews:
+- As a **user**, I want to **submit reviews (up to 5 stars)** so that I can **share my experience** with others.
+- As a **user**, I want **pagination for reviews** to **easily browse through feedback**.
+- As a **user**, I want to see the **average rating and distribution** (how many 1's, 5's, etc.) to **quickly assess product quality**.
+- As a **user**, I want to know **how many people recommend the product** (%) to **gauge general satisfaction**.
+- As a **user**, I want the ability to **attach photos with my reviews** for a **more informative feedback**.
+- As a **user**, I want to **filter and sort reviews** and use a **text search** within them for **specific insights**.
 
 ### Search Functionality:
-- Allow users to search products by name or category.
-- Display search results in the product listing format.
-- Real time results.
+- As a **user**, I want to **search for products by name or category** so that I can **find specific items quickly**.
+- As a **user**, I want the **search results displayed in the product listing format** for **consistency in browsing**.
+- As a **user**, I want **real-time search results** for a **more efficient and responsive search experience**.
+
+---
 
 ## Shopping Cart:
 
